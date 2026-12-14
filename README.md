@@ -101,12 +101,24 @@ See the paper for the evaluation protocol and analysis.
 
 ## Citation
 
-Publication details and BibTeX will be added when available.
+Please kindly cite our [paper](https://doi.org/10.1016/j.ophoto.2026.100167) if the dataset and models used in the study are useful for your research.
 
-## License
+Sengun, E., Aksoy, S., Sertel, E., & Fransson, J. E. S. (2027). Comparative analysis of YOLO models on tree detection using UAV RGB imagery. ISPRS Open Journal of Photogrammetry and Remote Sensing, 23, 100167. https://doi.org/10.1016/j.ophoto.2026.100167
 
-Dataset and model-weight licenses will be added with the public release.
+```bibtex
+@article{SENGUN2027100167,
+title = {Comparative analysis of YOLO models on tree detection using UAV RGB imagery},
+journal = {ISPRS Open Journal of Photogrammetry and Remote Sensing},
+volume = {23},
+pages = {100167},
+year = {2027},
+issn = {2667-3932},
+doi = {https://doi.org/10.1016/j.ophoto.2026.100167},
+url = {https://www.sciencedirect.com/science/article/pii/S2667393226000530},
+author = {Esra Sengun and Samet Aksoy and Elif Sertel and Johan E.S. Fransson},
+keywords = {YOLO, Individual tree detection, Unmanned aerial vehicle, Object detection, Deep learning, Boreal forest}
+}
+```
 
-<!-- Replace these destinations with the external download URLs when published. -->
 [dataset-download]: #datasets
 [weights-download]: #model-weights
